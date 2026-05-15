@@ -25,3 +25,7 @@ features = ["spin_no_std"]
 name = "nixta_os"
 test = true
 bench = false
+
+[[test]]
+name = "should_panic"
+harness = false
